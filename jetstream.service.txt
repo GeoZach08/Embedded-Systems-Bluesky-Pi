@@ -1,0 +1,15 @@
+[Unit]
+Description=Jetstream Real-Time Telemetry
+After=network.target
+
+[Service]
+ExecStart=/home/zach/jetstream_rt
+WorkingDirectory=/home/zach
+StandardOutput=inherit
+StandardError=inherit
+Restart=always
+RestartSec=5
+User=zach
+
+[Install]
+WantedBy=multi-user.target
